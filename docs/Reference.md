@@ -17,3 +17,5 @@
 ### Connectivity standards
 - **LoRa / 27MHz CB:** Primary high-resilience, low-bandwidth transport.
 - **CRDTs / Gossip:** Primary synchronization and consensus logic.
+
+-- Updated by Klara AI for Specification Version 0.4 --
