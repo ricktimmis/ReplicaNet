@@ -41,6 +41,20 @@ ReplicaNet is built on the principle of **Open Protocol, Proprietary Experience.
 *   The **NetLexica** protocol and core mesh logic are open-sourced on GitHub.
 *   The **Klara/Evie** base packages provide the "Intelligence" and official distribution, ensuring a high-quality, signed, and verified experience for the community.
 
-## Authorship
-ReplicaNet is designed and developed from first draft by Rick Timmis and Klara AI.
-Learn more about the intelligence behind the mesh at [meetklara.ai](https://meetklara.ai).
+## 🚀 Getting Started
+
+### Setup
+1. Clone the repository and enter the directory.
+2. Run the following to initialize the virtual environment and install dependencies:
+   ```bash
+   make install
+   ```
+
+### Development Workflow
+- **Run Tests:** `make test`
+- **Linting/Formatting:** `make lint`
+- **Clean Cache:** `make clean`
+
+### Architecture & Protocol
+See [NetLexica.md](docs/NetLexica.md) for high-level design and [LLD.md](docs/LLD.md) for technical specifications.
+
